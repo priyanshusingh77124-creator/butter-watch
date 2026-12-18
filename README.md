@@ -1,6 +1,6 @@
 # Butter Watch
 
-Reads prices off shop pages and says where to buy today. A portfolio demo by [HeadScratch](https://headscratch.vercel.app). The bakery, the shops and their prices are made up.
+Reads prices off shop pages and says where to buy today. A portfolio demo by [HeadScratch](https://headscratch.in). The bakery, the shops and their prices are made up.
 
 **Live:** https://butter-watch.vercel.app
 

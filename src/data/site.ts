@@ -131,6 +131,6 @@ export const site = {
   footer: {
     text: "Butter Watch is a demo by HeadScratch. The bakery, the shops and their prices are made up.",
     link: "Want something watched?",
-    href: "https://headscratch.vercel.app/#contact",
+    href: "https://headscratch.in/#contact",
   },
 };
