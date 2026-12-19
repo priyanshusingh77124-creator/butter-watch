@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Caprasimo, Hanken_Grotesk } from "next/font/google";
 import { HireLink } from "@/components/HireLink";
 import { site } from "@/data/site";
+import { PreviewFor } from "@/components/PreviewFor";
 import "./globals.css";
 
 const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", display: "swap" });
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a href="#prices" className="btn btn-butter sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-10">
           {site.skipLink}
         </a>
+        <PreviewFor copy={site.preview} />
         {children}
         <footer className="border-t border-cocoa-line">
           <p className="mx-auto max-w-5xl px-4 py-6 sm:px-8">

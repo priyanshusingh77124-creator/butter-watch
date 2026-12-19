@@ -12,6 +12,17 @@ export const site = {
   url: "https://butter-watch.vercel.app",
   skipLink: "Skip to the prices",
   newTab: "(opens in a new tab)",
+  /** Personal previews for cold messages: ?for=Business+Name&city=City. See PreviewFor. */
+  preview: {
+    names: [],
+    madeFor: "Preview made for {name}.",
+    note: "The bakery, shops and prices are made up. Yours would watch your own suppliers every morning.",
+    cta: "Make it mine",
+    dismiss: "Close the preview bar",
+    whatsapp: "919555895510",
+    message: "Hi Priyanshu! I saw the price tracker preview you made for {name}. I’d like to talk about one like it.",
+    newTab: "(opens in a new tab)",
+  },
   loading: "Fetching this morning’s prices…",
 
   hero: {
